@@ -1,0 +1,5 @@
+score used to rank strings,spearman
+|coefficient| (standard rule),0.8838343408064202
+model A: string + coefficient only,0.9514059955796953
+model B: + angles of remaining layers,0.9883874915528676
+model C: + each qubit's Bloch vector,0.9968079007399261

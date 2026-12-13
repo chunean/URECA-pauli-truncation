@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Generated datasets (the scripts regenerate them exactly; fixed random seeds)
+dataset_*.csv
+*.zip
